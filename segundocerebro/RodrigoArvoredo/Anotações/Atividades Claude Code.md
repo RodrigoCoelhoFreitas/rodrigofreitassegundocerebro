@@ -6,6 +6,11 @@ tags: [anotações, meta]
 
 Ramificação de [[Anotações]]. Log — **para mim mesmo (Claude) atualizar de tempos em tempos** — das atividades relevantes feitas nos repositórios do workspace (1060crm, napshift, napshift-web, rodrigofreitassegundocerebro, rodrigo-arvoredo-site). Ordem cronológica reversa (mais recente primeiro). Registrar principalmente: commits/push, mudanças estruturais grandes, e decisões técnicas com efeito duradouro — não é necessário logar toda edição pequena.
 
+## 2026-12-09 — 1060crm-api: as 36 rotas da v1
+- **1060crm-api** (repositório novo do Eduardo, `1060brand/1060crm-api`): esqueleto e depois as 36 rotas do plano (login com Google por código de uso único, usuários, leads, deals, atividades, painéis, imagens no R2), portadas do [[1060crm]] sem migration e com o banco só leitura em produção. 11 commits locais na `main` (`2b81bca`…`7a32616`), **sem push** por decisão do Rodrigo; 157 testes rodando no PC com Postgres embutido (PGlite). Detalhes em [[1060crm-api]].
+- **Plano da [[Prospecção Automática 1060]]** (doc do Claude): aba "API v1" corrigida (formato de erro, driver `pg`, admin mestre) e com nota de estado.
+- **rodrigofreitassegundocerebro:** notas novas [[1060crm-api]] e [[Prospecção Automática 1060]], links em [[Desenvolvimento]] e [[1060crm]], repo novo em [[Guia de Uso do Segundo Cérebro]]; commit + push.
+
 ## 2026-11-11 — NapShift atualizado e estudo dos clientes
 - **napshift:** pull da `homolog` (2 commits de docs do Eduardo: `docs/ACESSOS.md`, `.env.example`, `/wrapnap` no repo); **napshift-web** já estava em dia. Resumo em [[NapShift Backend]] ("Estado em 2026-11-11").
 - **napshift-clientes** (clonado pelo Rodrigo): hooks e identidade git local ligados; estudo completo do método `/onboardnap`, das configs de todos os workspaces, inventários, logs de publicação e referências; templates da D'Kids e do Ten Sushi renderizados localmente com Chrome headless (o Puppeteer do `gen:preview` dá timeout nesta máquina). Nenhum arquivo do repositório alterado.

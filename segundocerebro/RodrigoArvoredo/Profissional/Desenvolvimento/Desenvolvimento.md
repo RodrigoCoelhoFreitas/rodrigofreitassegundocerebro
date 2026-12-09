@@ -8,6 +8,8 @@ Ramificação de [[Rodrigo Coelho Freitas]]. Conhecimento técnico dos projetos 
 
 ## Projetos
 - [[1060crm]] — CRM interno da 1060 Brand (leads/vendas).
+- [[1060crm-api]] — backend novo do CRM, dono único do banco (Fastify, mesma pilha do NapShift); 36 rotas prontas em 2026-12-09, sem migration.
+- [[Prospecção Automática 1060]] — plano de prospecção ativa por WhatsApp com passagem para humano; fase B, em cima da [[1060crm-api]].
 - [[NapShift Backend]] — motor do produto NapShift (Fastify + agentes de IA).
 - [[NapShift Web]] — frontend do NapShift (Next.js).
 - **[[Clientes NapShift]]** — as marcas que o NapShift opera, estudadas no repositório `napshift-clientes` (2026-11-11): [[AEMJS no NapShift]], [[Casa ProVida no NapShift]], [[Carlson Gracie no NapShift]], [[D'Kids no NapShift]], [[EMMV no NapShift]], [[Ten Sushi no NapShift]] e [[Marcas da Casa no NapShift]].
