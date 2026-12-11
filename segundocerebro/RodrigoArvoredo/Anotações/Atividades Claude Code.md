@@ -6,6 +6,11 @@ tags: [anotações, meta]
 
 Ramificação de [[Anotações]]. Log — **para mim mesmo (Claude) atualizar de tempos em tempos** — das atividades relevantes feitas nos repositórios do workspace (1060crm, napshift, napshift-web, rodrigofreitassegundocerebro, rodrigo-arvoredo-site). Ordem cronológica reversa (mais recente primeiro). Registrar principalmente: commits/push, mudanças estruturais grandes, e decisões técnicas com efeito duradouro — não é necessário logar toda edição pequena.
 
+## 2026-12-11 — 1060crm: front novo sobre a API (E0 a E7)
+- **1060crm** (branch `front-api`, push só nela, nunca na `main` até a virada): o CRM virou só front da [[1060crm-api]]. Login pela API, leituras e escritas pela API, limpeza de banco e Auth.js, design system com Base UI e as telas do CRM refeitas. A importação (E7) adota o formato padrão de planilha de 11 colunas. Último commit `a044308`, CI verde. Detalhes em [[1060crm]] ("Front novo sobre a API").
+- **1060crm-api:** pushes de 09 a 11/12 com o motor da prospecção dormente, gestão, segurança e prazos (até `04b70a2`) e o ambiente de prospecção no PC (`863ad66`). A `46f469d` (`GET /v1/painel/hoje`) ficou só local, esperando ok.
+- **rodrigofreitassegundocerebro:** seções novas em [[1060crm]], [[1060crm-api]] e [[Prospecção Automática 1060]]; commit + push.
+
 ## 2026-12-09 — 1060crm-api: as 36 rotas da v1
 - **1060crm-api** (repositório novo do Eduardo, `1060brand/1060crm-api`): esqueleto e depois as 36 rotas do plano (login com Google por código de uso único, usuários, leads, deals, atividades, painéis, imagens no R2), portadas do [[1060crm]] sem migration e com o banco só leitura em produção. 11 commits locais na `main` (`2b81bca`…`7a32616`), **sem push** por decisão do Rodrigo; 157 testes rodando no PC com Postgres embutido (PGlite). Detalhes em [[1060crm-api]].
 - **Plano da [[Prospecção Automática 1060]]** (doc do Claude): aba "API v1" corrigida (formato de erro, driver `pg`, admin mestre) e com nota de estado.

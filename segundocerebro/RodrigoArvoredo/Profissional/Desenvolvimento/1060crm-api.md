@@ -43,11 +43,15 @@ Sempre para o lado seguro, cada uma com teste:
 ## Subir
 Push direto na `main`, sem PR (cada push é um deploy no EasyPanel). Até 3 pushes por dia no horário comercial, esperando o `/health` verde entre eles; quebrou = `git revert` + push, nunca `--force`. O serviço é criado pelo Rodrigo no EasyPanel; token Git, webhook, domínio, usuário de banco só leitura, OAuth Google e token R2 vêm do Eduardo.
 
+## Estado em 2026-12-11
+- **No ar desde 2026-12-09:** o primeiro push subiu (`0d78c09..94ced7a`) e a checagem do GitHub ficou verde, incluindo a imagem Docker. Depois vieram o motor da prospecção dormente e as rodadas de gestão, até `04b70a2` (cabeçalhos de segurança e prazos, planilha `GET /v1/leads.csv`, auditoria de links portada) e `863ad66` (prospecção no PC: `banco:local -- --zerar --semente --prospeccao`, `npm run dev:prospeccao` com WhatsApp e IA falsos, `simular:lead`). Ao todo, cerca de 103 rotas e 365 testes.
+- **Importação por CSV** já existe na API (`/v1/importacoes`): prévia, gravar em lote novo tudo ou nada, listar lotes, desfazer lote não trabalhado, modelo e relatório de recusas. O front usa isso na tela de importação do [[1060crm]].
+- **Só no PC:** `46f469d` (`GET /v1/painel/hoje`, deals em aberto da equipe para o Hoje do admin; só leitura, sem migration). Espera o ok do Rodrigo e um horário fora do comercial para subir.
+
 ## Pendências
-- Primeiro push (em 2026-12-09 ficaram 11 commits locais, de `2b81bca` a `7a32616`) — só depois do serviço criado no EasyPanel.
-- Build Docker não testado no PC (sem Docker); a primeira prova é a checagem do GitHub ou o EasyPanel.
+- Subir a `46f469d` com o ok do Rodrigo.
 - Login com o Google real depende do cliente OAuth do Eduardo.
-- Front (`1060crm`) parado por decisão do Rodrigo: a troca das telas para a API é uma etapa à parte.
+- Migrations da fase B (rascunhos em `drizzle-prospeccao/`) só na janela combinada.
 
 ## Relacionamentos
 - Substitui o acesso a dados do [[1060crm]].

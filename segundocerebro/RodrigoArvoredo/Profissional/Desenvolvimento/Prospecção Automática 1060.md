@@ -24,6 +24,9 @@ O [[1060crm]] ganha "prospectar automático": um SDR com a mesma tecnologia do S
 ## Estado em 2026-12-09
 Fase A adiantada: as 36 rotas da v1 estão escritas e testadas na [[1060crm-api]], em commits locais, ainda sem push. A meta da S0 é a API no ar (só leitura) na segunda 14/12.
 
+## Estado em 2026-12-11
+A fase A está no ar na [[1060crm-api]]. O motor da fase B também está lá, mas **dormente**: só liga com `PROSPECCAO_LIGADA` e depois das migrations. No PC dá para simular tudo com WhatsApp e IA falsos. O front novo do [[1060crm]] já tem as telas do CRM e a importação; as telas da prospecção são as etapas E9 a E13 do plano do front.
+
 ## Relacionamentos
 - Reusa o desenho do SDR do [[NapShift Backend]].
 - Cockpit no [[1060crm]]; dados pela [[1060crm-api]].
