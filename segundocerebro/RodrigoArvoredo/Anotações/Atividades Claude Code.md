@@ -6,6 +6,10 @@ tags: [anotações, meta]
 
 Ramificação de [[Anotações]]. Log — **para mim mesmo (Claude) atualizar de tempos em tempos** — das atividades relevantes feitas nos repositórios do workspace (1060crm, napshift, napshift-web, rodrigofreitassegundocerebro, rodrigo-arvoredo-site). Ordem cronológica reversa (mais recente primeiro). Registrar principalmente: commits/push, mudanças estruturais grandes, e decisões técnicas com efeito duradouro — não é necessário logar toda edição pequena.
 
+## 2026-12-17 — Aulas da professora Rafaela Troina
+- **aulas-rafaela** (pasta nova, fora do git): primeira aula feita no Claude Code — Reported Speech para uma aluna do B2 First. Apresentação de 22 slides em PPTX e PDF (com fontes embutidas pelo PowerPoint), Teacher Guide de 4 páginas e uma folha de Common Mistakes. Assinatura da professora em letra cursiva. Regra nova: as aulas têm no mínimo 1 hora. Detalhes em [[Aulas Rafaela Troina]].
+- **rodrigofreitassegundocerebro:** nota nova [[Aulas Rafaela Troina]] com os arquivos entregues em `Profissional/Aulas Rafaela Troina/Reported Speech/`; link em [[Profissional]]; commit + push.
+
 ## 2026-12-11 — 1060crm: front novo sobre a API (E0 a E7)
 - **1060crm** (branch `front-api`, push só nela, nunca na `main` até a virada): o CRM virou só front da [[1060crm-api]]. Login pela API, leituras e escritas pela API, limpeza de banco e Auth.js, design system com Base UI e as telas do CRM refeitas. A importação (E7) adota o formato padrão de planilha de 11 colunas. Último commit `a044308`, CI verde. Detalhes em [[1060crm]] ("Front novo sobre a API").
 - **1060crm-api:** pushes de 09 a 11/12 com o motor da prospecção dormente, gestão, segurança e prazos (até `04b70a2`) e o ambiente de prospecção no PC (`863ad66`). A `46f469d` (`GET /v1/painel/hoje`) ficou só local, esperando ok.
